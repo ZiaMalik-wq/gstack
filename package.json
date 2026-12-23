@@ -1,7 +1,7 @@
-﻿{
+{
   "name": "gstack",
   "version": "1.79.0",
-  "description": "Garry's Stack \u2014 Claude Code skills + fast headless browser. One repo, one install, entire AI engineering workflow.",
+  "description": "Garry's Stack — Claude Code skills + fast headless browser. One repo, one install, entire AI engineering workflow.",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -90,4 +90,3 @@
     "playwright-core@1.62.1": "patches/playwright-core@1.62.1.patch"
   }
 }
-
